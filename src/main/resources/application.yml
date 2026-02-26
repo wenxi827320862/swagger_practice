@@ -1,0 +1,8 @@
+# ???????
+server:
+  port: 8080
+# ??Springfox?Spring Boot 2.6+?????
+spring:
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
